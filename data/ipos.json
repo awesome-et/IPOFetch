@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:10:38Z",
+  "generatedAt": "2026-11-29T14:38:58Z",
   "ipos": [
     {
       "companyName": "A J Packaging Limited",
@@ -93,8 +93,8 @@
       "faceValue": null,
       "issueSize": "₹35.64 Cr",
       "gmp": {
-        "value": 3.0,
-        "percent": 3.03
+        "value": null,
+        "percent": 0.0
       },
       "subscriptionTimes": "0.8x"
     },
