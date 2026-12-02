@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-01T07:59:06Z",
+  "generatedAt": "2026-12-02T05:23:07Z",
   "ipos": [
     {
-      "companyName": "Monomark Engineering (India) Limited",
+      "companyName": "Encube Ethicals Limited",
       "platform": null,
       "status": "upcoming",
-      "openDate": "2026-12-02",
-      "closeDate": "2026-12-04",
-      "listingDate": "2026-12-09",
+      "openDate": "2026-12-03",
+      "closeDate": "2026-12-07",
+      "listingDate": "2026-12-10",
       "priceBand": {
-        "min": 60.0,
-        "max": 65.0
+        "min": 625.0,
+        "max": 657.0
       },
-      "lotSize": "225",
+      "lotSize": "22",
       "faceValue": null,
-      "issueSize": "₹175.50 Cr",
+      "issueSize": "₹2830.79 Cr",
       "gmp": {
-        "value": 17.0,
-        "percent": 26.15
+        "value": 187.0,
+        "percent": 28.46
       },
       "subscriptionTimes": "-"
     },
     {
-      "companyName": "Swara Baby Products Limited",
+      "companyName": "Travelstack Tech Limited",
       "platform": null,
       "status": "upcoming",
-      "openDate": "2026-12-02",
-      "closeDate": "2026-12-04",
-      "listingDate": "2026-12-09",
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "listingDate": "2026-12-11",
       "priceBand": {
-        "min": 105.0,
-        "max": 111.0
+        "min": 166.0,
+        "max": 175.0
       },
-      "lotSize": "135",
+      "lotSize": "85",
       "faceValue": null,
-      "issueSize": "₹799.88 Cr",
+      "issueSize": "₹662.65 Cr",
       "gmp": {
-        "value": 3.0,
-        "percent": 2.7
+        "value": null,
+        "percent": 0.0
       },
       "subscriptionTimes": "-"
     },
@@ -56,7 +56,7 @@
         "value": 26.0,
         "percent": 14.44
       },
-      "subscriptionTimes": "4.06x"
+      "subscriptionTimes": "5.7x"
     },
     {
       "companyName": "Matangi Rubber Limited",
@@ -73,7 +73,41 @@
         "value": 34.0,
         "percent": 19.77
       },
-      "subscriptionTimes": "6.07x"
+      "subscriptionTimes": "13.47x"
+    },
+    {
+      "companyName": "Monomark Engineering (India) Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-09",
+      "priceBand": null,
+      "lotSize": "225",
+      "faceValue": null,
+      "issueSize": "₹175.50 Cr",
+      "gmp": {
+        "value": 15.0,
+        "percent": 23.08
+      },
+      "subscriptionTimes": "1.17x"
+    },
+    {
+      "companyName": "Swara Baby Products Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-09",
+      "priceBand": null,
+      "lotSize": "135",
+      "faceValue": null,
+      "issueSize": "₹799.88 Cr",
+      "gmp": {
+        "value": 2.0,
+        "percent": 1.8
+      },
+      "subscriptionTimes": "0.02x"
     }
   ]
 }
