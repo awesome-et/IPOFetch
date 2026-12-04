@@ -1,4 +1,187 @@
 {
-  "generatedAt": "2026-12-04T06:27:28Z",
-  "ipos": []
+  "generatedAt": "2026-12-04T16:29:18Z",
+  "ipos": [
+    {
+      "companyName": "Gujarat Victory Forgings Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "listingDate": "2026-12-14",
+      "priceBand": {
+        "min": 142.0,
+        "max": 152.0
+      },
+      "lotSize": "98",
+      "faceValue": null,
+      "issueSize": "₹281.20 Cr",
+      "gmp": {
+        "value": 21.0,
+        "percent": 13.82
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Shreyas Fabtech Limited",
+      "platform": "SME",
+      "status": "upcoming",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "listingDate": "2026-12-14",
+      "priceBand": {
+        "min": 66.0,
+        "max": 70.0
+      },
+      "lotSize": "2000",
+      "faceValue": null,
+      "issueSize": "₹40.40 Cr",
+      "gmp": {
+        "value": 2.0,
+        "percent": 2.86
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Yogiraj Powertech Limited",
+      "platform": "SME",
+      "status": "upcoming",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "listingDate": "2026-12-14",
+      "priceBand": {
+        "min": 81.0,
+        "max": 81.0
+      },
+      "lotSize": "1600",
+      "faceValue": null,
+      "issueSize": "₹52.73 Cr",
+      "gmp": {
+        "value": null,
+        "percent": 0.0
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Mehta Hitech Industries Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": "2026-12-08",
+      "closeDate": "2026-12-10",
+      "listingDate": "2026-12-15",
+      "priceBand": {
+        "min": 225.0,
+        "max": 240.0
+      },
+      "lotSize": "60",
+      "faceValue": null,
+      "issueSize": "₹153.50 Cr",
+      "gmp": {
+        "value": 30.0,
+        "percent": 12.5
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Milestone Gears Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": "2026-12-08",
+      "closeDate": "2026-12-10",
+      "listingDate": "2026-12-15",
+      "priceBand": {
+        "min": 211.0,
+        "max": 222.0
+      },
+      "lotSize": "67",
+      "faceValue": null,
+      "issueSize": "₹975.00 Cr",
+      "gmp": {
+        "value": 13.0,
+        "percent": 5.86
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Encube Ethicals Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-10",
+      "priceBand": null,
+      "lotSize": "22",
+      "faceValue": null,
+      "issueSize": "₹2830.79 Cr",
+      "gmp": {
+        "value": 225.0,
+        "percent": 34.25
+      },
+      "subscriptionTimes": "2.35x"
+    },
+    {
+      "companyName": "Integris Medtech Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-11",
+      "priceBand": null,
+      "lotSize": "31",
+      "faceValue": null,
+      "issueSize": "₹1112.60 Cr",
+      "gmp": {
+        "value": 15.0,
+        "percent": 3.17
+      },
+      "subscriptionTimes": "0.08x"
+    },
+    {
+      "companyName": "Shree Balajee Tapes and Packaging Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": null,
+      "priceBand": null,
+      "lotSize": null,
+      "faceValue": null,
+      "issueSize": null,
+      "gmp": null,
+      "subscriptionTimes": null
+    },
+    {
+      "companyName": "TMC Transformers (India) Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-11",
+      "priceBand": null,
+      "lotSize": "23",
+      "faceValue": null,
+      "issueSize": "₹550.00 Cr",
+      "gmp": {
+        "value": 30.0,
+        "percent": 4.67
+      },
+      "subscriptionTimes": "0.15x"
+    },
+    {
+      "companyName": "Travelstack Tech Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-11",
+      "priceBand": null,
+      "lotSize": "85",
+      "faceValue": null,
+      "issueSize": "₹662.65 Cr",
+      "gmp": {
+        "value": 2.5,
+        "percent": 1.43
+      },
+      "subscriptionTimes": "0.15x"
+    }
+  ]
 }
