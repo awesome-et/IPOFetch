@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:17:27Z",
+  "generatedAt": "2026-12-05T09:53:48Z",
   "ipos": [
     {
       "companyName": "Gujarat Victory Forgings Limited",
@@ -16,8 +16,8 @@
       "faceValue": null,
       "issueSize": "₹281.20 Cr",
       "gmp": {
-        "value": 16.0,
-        "percent": 10.53
+        "value": 18.5,
+        "percent": 12.17
       },
       "subscriptionTimes": "-"
     },
@@ -96,8 +96,8 @@
       "faceValue": null,
       "issueSize": "₹975.00 Cr",
       "gmp": {
-        "value": 10.0,
-        "percent": 4.5
+        "value": 4.0,
+        "percent": 1.8
       },
       "subscriptionTimes": "-"
     },
@@ -113,8 +113,8 @@
       "faceValue": null,
       "issueSize": "₹2830.79 Cr",
       "gmp": {
-        "value": 225.0,
-        "percent": 34.25
+        "value": 223.0,
+        "percent": 33.94
       },
       "subscriptionTimes": "2.35x"
     },
@@ -130,8 +130,8 @@
       "faceValue": null,
       "issueSize": "₹1112.60 Cr",
       "gmp": {
-        "value": 15.0,
-        "percent": 3.17
+        "value": 14.5,
+        "percent": 3.07
       },
       "subscriptionTimes": "0.08x"
     },
@@ -161,8 +161,8 @@
       "faceValue": null,
       "issueSize": "₹550.00 Cr",
       "gmp": {
-        "value": 28.0,
-        "percent": 4.36
+        "value": 31.5,
+        "percent": 4.91
       },
       "subscriptionTimes": "0.15x"
     },
