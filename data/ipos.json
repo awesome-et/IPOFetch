@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:32:00Z",
+  "generatedAt": "2026-12-07T10:37:53Z",
   "ipos": [
     {
       "companyName": "Mehta Hitech Industries Limited",
@@ -16,8 +16,8 @@
       "faceValue": null,
       "issueSize": "₹153.50 Cr",
       "gmp": {
-        "value": 29.0,
-        "percent": 12.08
+        "value": 28.5,
+        "percent": 11.88
       },
       "subscriptionTimes": "-"
     },
@@ -36,32 +36,35 @@
       "faceValue": null,
       "issueSize": "₹975.00 Cr",
       "gmp": {
-        "value": 4.0,
-        "percent": 1.8
+        "value": 4.5,
+        "percent": 2.03
       },
       "subscriptionTimes": "-"
     },
     {
-      "companyName": "Encube Ethicals Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-10",
-      "priceBand": null,
-      "lotSize": "22",
-      "faceValue": null,
-      "issueSize": "₹2830.79 Cr",
-      "gmp": {
-        "value": 220.0,
-        "percent": 33.49
+      "companyName": "Aditya Creative Ornaments Limited",
+      "platform": "SME",
+      "status": "upcoming",
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "listingDate": "2026-12-16",
+      "priceBand": {
+        "min": 101.0,
+        "max": 106.0
       },
-      "subscriptionTimes": "2.35x"
+      "lotSize": "1200",
+      "faceValue": null,
+      "issueSize": "₹55.08 Cr",
+      "gmp": {
+        "value": null,
+        "percent": 0.0
+      },
+      "subscriptionTimes": "-"
     },
     {
       "companyName": "Gujarat Victory Forgings Limited",
       "platform": null,
-      "status": "upcoming",
+      "status": "open",
       "openDate": null,
       "closeDate": null,
       "listingDate": "2026-12-14",
@@ -70,10 +73,10 @@
       "faceValue": null,
       "issueSize": "₹281.20 Cr",
       "gmp": {
-        "value": 17.0,
-        "percent": 11.18
+        "value": 13.0,
+        "percent": 8.55
       },
-      "subscriptionTimes": "-"
+      "subscriptionTimes": "0.6x"
     },
     {
       "companyName": "Integris Medtech Limited",
@@ -87,10 +90,10 @@
       "faceValue": null,
       "issueSize": "₹1112.60 Cr",
       "gmp": {
-        "value": 14.0,
-        "percent": 2.96
+        "value": 10.0,
+        "percent": 2.11
       },
-      "subscriptionTimes": "0.08x"
+      "subscriptionTimes": "0.2x"
     },
     {
       "companyName": "Shree Balajee Tapes and Packaging Limited",
@@ -109,7 +112,7 @@
     {
       "companyName": "Shreyas Fabtech Limited",
       "platform": "SME",
-      "status": "upcoming",
+      "status": "open",
       "openDate": null,
       "closeDate": null,
       "listingDate": "2026-12-14",
@@ -118,10 +121,10 @@
       "faceValue": null,
       "issueSize": "₹40.40 Cr",
       "gmp": {
-        "value": 2.0,
-        "percent": 2.86
+        "value": 3.0,
+        "percent": 4.29
       },
-      "subscriptionTimes": "-"
+      "subscriptionTimes": "1.97x"
     },
     {
       "companyName": "TMC Transformers (India) Limited",
@@ -135,10 +138,10 @@
       "faceValue": null,
       "issueSize": "₹549.79 Cr",
       "gmp": {
-        "value": 32.0,
-        "percent": 4.98
+        "value": 29.0,
+        "percent": 4.52
       },
-      "subscriptionTimes": "0.15x"
+      "subscriptionTimes": "0.48x"
     },
     {
       "companyName": "Travelstack Tech Limited",
@@ -152,15 +155,15 @@
       "faceValue": null,
       "issueSize": "₹662.65 Cr",
       "gmp": {
-        "value": 2.5,
-        "percent": 1.43
+        "value": null,
+        "percent": 0.0
       },
-      "subscriptionTimes": "0.15x"
+      "subscriptionTimes": "0.23x"
     },
     {
       "companyName": "Yogiraj Powertech Limited",
       "platform": "SME",
-      "status": "upcoming",
+      "status": "open",
       "openDate": null,
       "closeDate": null,
       "listingDate": "2026-12-14",
@@ -172,7 +175,7 @@
         "value": 8.0,
         "percent": 9.88
       },
-      "subscriptionTimes": "-"
+      "subscriptionTimes": "0.04x"
     }
   ]
 }
