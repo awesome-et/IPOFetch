@@ -1,66 +1,6 @@
 {
-  "generatedAt": "2026-12-06T18:20:28Z",
+  "generatedAt": "2026-12-07T01:32:00Z",
   "ipos": [
-    {
-      "companyName": "Gujarat Victory Forgings Limited",
-      "platform": null,
-      "status": "upcoming",
-      "openDate": "2026-12-07",
-      "closeDate": "2026-12-09",
-      "listingDate": "2026-12-14",
-      "priceBand": {
-        "min": 142.0,
-        "max": 152.0
-      },
-      "lotSize": "98",
-      "faceValue": null,
-      "issueSize": "₹281.20 Cr",
-      "gmp": {
-        "value": 17.0,
-        "percent": 11.18
-      },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Shreyas Fabtech Limited",
-      "platform": "SME",
-      "status": "upcoming",
-      "openDate": "2026-12-07",
-      "closeDate": "2026-12-09",
-      "listingDate": "2026-12-14",
-      "priceBand": {
-        "min": 66.0,
-        "max": 70.0
-      },
-      "lotSize": "2000",
-      "faceValue": null,
-      "issueSize": "₹40.40 Cr",
-      "gmp": {
-        "value": 2.0,
-        "percent": 2.86
-      },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Yogiraj Powertech Limited",
-      "platform": "SME",
-      "status": "upcoming",
-      "openDate": "2026-12-07",
-      "closeDate": "2026-12-09",
-      "listingDate": "2026-12-14",
-      "priceBand": {
-        "min": 81.0,
-        "max": 81.0
-      },
-      "lotSize": "1600",
-      "faceValue": null,
-      "issueSize": "₹52.73 Cr",
-      "gmp": {
-        "value": 8.0,
-        "percent": 9.88
-      },
-      "subscriptionTimes": "-"
-    },
     {
       "companyName": "Mehta Hitech Industries Limited",
       "platform": null,
@@ -119,6 +59,23 @@
       "subscriptionTimes": "2.35x"
     },
     {
+      "companyName": "Gujarat Victory Forgings Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-14",
+      "priceBand": null,
+      "lotSize": "98",
+      "faceValue": null,
+      "issueSize": "₹281.20 Cr",
+      "gmp": {
+        "value": 17.0,
+        "percent": 11.18
+      },
+      "subscriptionTimes": "-"
+    },
+    {
       "companyName": "Integris Medtech Limited",
       "platform": null,
       "status": "open",
@@ -148,6 +105,23 @@
       "issueSize": null,
       "gmp": null,
       "subscriptionTimes": null
+    },
+    {
+      "companyName": "Shreyas Fabtech Limited",
+      "platform": "SME",
+      "status": "upcoming",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-14",
+      "priceBand": null,
+      "lotSize": "2000",
+      "faceValue": null,
+      "issueSize": "₹40.40 Cr",
+      "gmp": {
+        "value": 2.0,
+        "percent": 2.86
+      },
+      "subscriptionTimes": "-"
     },
     {
       "companyName": "TMC Transformers (India) Limited",
@@ -182,6 +156,23 @@
         "percent": 1.43
       },
       "subscriptionTimes": "0.15x"
+    },
+    {
+      "companyName": "Yogiraj Powertech Limited",
+      "platform": "SME",
+      "status": "upcoming",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-14",
+      "priceBand": null,
+      "lotSize": "1600",
+      "faceValue": null,
+      "issueSize": "₹52.73 Cr",
+      "gmp": {
+        "value": 8.0,
+        "percent": 9.88
+      },
+      "subscriptionTimes": "-"
     }
   ]
 }
