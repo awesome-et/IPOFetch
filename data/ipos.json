@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:24:42Z",
+  "generatedAt": "2026-12-09T13:48:59Z",
   "ipos": [
     {
       "companyName": "Lalbaba Engineering Limited",
@@ -16,8 +16,8 @@
       "faceValue": null,
       "issueSize": "₹967.00 Cr",
       "gmp": {
-        "value": 50.5,
-        "percent": 11.97
+        "value": 66.0,
+        "percent": 15.64
       },
       "subscriptionTimes": "-"
     },
@@ -42,6 +42,26 @@
       "subscriptionTimes": "-"
     },
     {
+      "companyName": "Atomberg Technologies Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": "2026-12-11",
+      "closeDate": "2026-12-15",
+      "listingDate": "2026-12-18",
+      "priceBand": {
+        "min": 120.0,
+        "max": 127.0
+      },
+      "lotSize": "118",
+      "faceValue": null,
+      "issueSize": "₹1329.57 Cr",
+      "gmp": {
+        "value": 27.0,
+        "percent": 21.26
+      },
+      "subscriptionTimes": "-"
+    },
+    {
       "companyName": "Adani Enterprises Limited",
       "platform": null,
       "status": "open",
@@ -58,7 +78,7 @@
     {
       "companyName": "Aditya Creative Ornaments Limited",
       "platform": "SME",
-      "status": "upcoming",
+      "status": "open",
       "openDate": null,
       "closeDate": null,
       "listingDate": "2026-12-16",
@@ -67,32 +87,15 @@
       "faceValue": null,
       "issueSize": "₹55.08 Cr",
       "gmp": {
-        "value": null,
-        "percent": 0.0
+        "value": 2.0,
+        "percent": 1.89
       },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Gujarat Victory Forgings Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-14",
-      "priceBand": null,
-      "lotSize": "98",
-      "faceValue": null,
-      "issueSize": "₹281.20 Cr",
-      "gmp": {
-        "value": 5.5,
-        "percent": 3.62
-      },
-      "subscriptionTimes": "1.25x"
+      "subscriptionTimes": "0.49x"
     },
     {
       "companyName": "InCred Holdings Limited",
       "platform": null,
-      "status": "upcoming",
+      "status": "open",
       "openDate": null,
       "closeDate": null,
       "listingDate": "2026-12-16",
@@ -104,7 +107,7 @@
         "value": 2.0,
         "percent": 1.54
       },
-      "subscriptionTimes": "-"
+      "subscriptionTimes": "0.36x"
     },
     {
       "companyName": "Mehta Hitech Industries Limited",
@@ -116,12 +119,12 @@
       "priceBand": null,
       "lotSize": "60",
       "faceValue": null,
-      "issueSize": "₹153.50 Cr",
+      "issueSize": "₹153.24 Cr",
       "gmp": {
-        "value": 23.0,
-        "percent": 9.58
+        "value": 24.0,
+        "percent": 10.0
       },
-      "subscriptionTimes": "1.31x"
+      "subscriptionTimes": "5.81x"
     },
     {
       "companyName": "Milestone Gears Limited",
@@ -138,29 +141,12 @@
         "value": 5.0,
         "percent": 2.25
       },
-      "subscriptionTimes": "0.17x"
-    },
-    {
-      "companyName": "Shreyas Fabtech Limited",
-      "platform": "SME",
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-14",
-      "priceBand": null,
-      "lotSize": "2000",
-      "faceValue": null,
-      "issueSize": "₹40.40 Cr",
-      "gmp": {
-        "value": 3.0,
-        "percent": 4.29
-      },
-      "subscriptionTimes": "2.4x"
+      "subscriptionTimes": "0.21x"
     },
     {
       "companyName": "Veritas Finance Limited",
       "platform": null,
-      "status": "upcoming",
+      "status": "open",
       "openDate": null,
       "closeDate": null,
       "listingDate": "2026-12-16",
@@ -169,27 +155,10 @@
       "faceValue": null,
       "issueSize": "₹1183.57 Cr",
       "gmp": {
-        "value": 5.0,
-        "percent": 1.42
+        "value": 3.0,
+        "percent": 0.85
       },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Yogiraj Powertech Limited",
-      "platform": "SME",
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-14",
-      "priceBand": null,
-      "lotSize": "1600",
-      "faceValue": null,
-      "issueSize": "₹52.73 Cr",
-      "gmp": {
-        "value": 14.0,
-        "percent": 17.28
-      },
-      "subscriptionTimes": "0.41x"
+      "subscriptionTimes": "0.05x"
     }
   ]
 }
