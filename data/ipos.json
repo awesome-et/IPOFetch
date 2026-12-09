@@ -1,66 +1,6 @@
 {
-  "generatedAt": "2026-12-08T12:29:21Z",
+  "generatedAt": "2026-12-09T00:24:42Z",
   "ipos": [
-    {
-      "companyName": "Aditya Creative Ornaments Limited",
-      "platform": "SME",
-      "status": "upcoming",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "listingDate": "2026-12-16",
-      "priceBand": {
-        "min": 101.0,
-        "max": 106.0
-      },
-      "lotSize": "1200",
-      "faceValue": null,
-      "issueSize": "₹55.08 Cr",
-      "gmp": {
-        "value": null,
-        "percent": 0.0
-      },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "InCred Holdings Limited",
-      "platform": null,
-      "status": "upcoming",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "listingDate": "2026-12-16",
-      "priceBand": {
-        "min": 123.0,
-        "max": 130.0
-      },
-      "lotSize": "115",
-      "faceValue": null,
-      "issueSize": "₹1494.05 Cr",
-      "gmp": {
-        "value": 2.0,
-        "percent": 1.54
-      },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Veritas Finance Limited",
-      "platform": null,
-      "status": "upcoming",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "listingDate": "2026-12-16",
-      "priceBand": {
-        "min": 333.0,
-        "max": 351.0
-      },
-      "lotSize": "42",
-      "faceValue": null,
-      "issueSize": "₹1183.57 Cr",
-      "gmp": {
-        "value": 5.0,
-        "percent": 1.42
-      },
-      "subscriptionTimes": "-"
-    },
     {
       "companyName": "Lalbaba Engineering Limited",
       "platform": null,
@@ -76,8 +16,8 @@
       "faceValue": null,
       "issueSize": "₹967.00 Cr",
       "gmp": {
-        "value": 37.5,
-        "percent": 8.89
+        "value": 50.5,
+        "percent": 11.97
       },
       "subscriptionTimes": "-"
     },
@@ -102,6 +42,37 @@
       "subscriptionTimes": "-"
     },
     {
+      "companyName": "Adani Enterprises Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": null,
+      "priceBand": null,
+      "lotSize": null,
+      "faceValue": null,
+      "issueSize": null,
+      "gmp": null,
+      "subscriptionTimes": null
+    },
+    {
+      "companyName": "Aditya Creative Ornaments Limited",
+      "platform": "SME",
+      "status": "upcoming",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-16",
+      "priceBand": null,
+      "lotSize": "1200",
+      "faceValue": null,
+      "issueSize": "₹55.08 Cr",
+      "gmp": {
+        "value": null,
+        "percent": 0.0
+      },
+      "subscriptionTimes": "-"
+    },
+    {
       "companyName": "Gujarat Victory Forgings Limited",
       "platform": null,
       "status": "open",
@@ -119,6 +90,23 @@
       "subscriptionTimes": "1.25x"
     },
     {
+      "companyName": "InCred Holdings Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-16",
+      "priceBand": null,
+      "lotSize": "115",
+      "faceValue": null,
+      "issueSize": "₹1494.05 Cr",
+      "gmp": {
+        "value": 2.0,
+        "percent": 1.54
+      },
+      "subscriptionTimes": "-"
+    },
+    {
       "companyName": "Mehta Hitech Industries Limited",
       "platform": null,
       "status": "open",
@@ -130,8 +118,8 @@
       "faceValue": null,
       "issueSize": "₹153.50 Cr",
       "gmp": {
-        "value": 25.0,
-        "percent": 10.42
+        "value": 23.0,
+        "percent": 9.58
       },
       "subscriptionTimes": "1.31x"
     },
@@ -153,20 +141,6 @@
       "subscriptionTimes": "0.17x"
     },
     {
-      "companyName": "Shree Balajee Tapes and Packaging Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": null,
-      "priceBand": null,
-      "lotSize": null,
-      "faceValue": null,
-      "issueSize": null,
-      "gmp": null,
-      "subscriptionTimes": null
-    },
-    {
       "companyName": "Shreyas Fabtech Limited",
       "platform": "SME",
       "status": "open",
@@ -184,6 +158,23 @@
       "subscriptionTimes": "2.4x"
     },
     {
+      "companyName": "Veritas Finance Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-16",
+      "priceBand": null,
+      "lotSize": "42",
+      "faceValue": null,
+      "issueSize": "₹1183.57 Cr",
+      "gmp": {
+        "value": 5.0,
+        "percent": 1.42
+      },
+      "subscriptionTimes": "-"
+    },
+    {
       "companyName": "Yogiraj Powertech Limited",
       "platform": "SME",
       "status": "open",
@@ -195,8 +186,8 @@
       "faceValue": null,
       "issueSize": "₹52.73 Cr",
       "gmp": {
-        "value": 15.0,
-        "percent": 18.52
+        "value": 14.0,
+        "percent": 17.28
       },
       "subscriptionTimes": "0.41x"
     }
