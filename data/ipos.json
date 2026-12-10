@@ -1,46 +1,6 @@
 {
-  "generatedAt": "2026-12-09T13:48:59Z",
+  "generatedAt": "2026-12-10T04:45:06Z",
   "ipos": [
-    {
-      "companyName": "Lalbaba Engineering Limited",
-      "platform": null,
-      "status": "upcoming",
-      "openDate": "2026-12-10",
-      "closeDate": "2026-12-14",
-      "listingDate": "2026-12-17",
-      "priceBand": {
-        "min": 400.0,
-        "max": 422.0
-      },
-      "lotSize": "35",
-      "faceValue": null,
-      "issueSize": "₹967.00 Cr",
-      "gmp": {
-        "value": 66.0,
-        "percent": 15.64
-      },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Social Worth Technologies Limited",
-      "platform": null,
-      "status": "upcoming",
-      "openDate": "2026-12-10",
-      "closeDate": "2026-12-14",
-      "listingDate": "2026-12-17",
-      "priceBand": {
-        "min": 170.0,
-        "max": 179.0
-      },
-      "lotSize": "83",
-      "faceValue": null,
-      "issueSize": "₹1418.81 Cr",
-      "gmp": {
-        "value": 7.0,
-        "percent": 3.91
-      },
-      "subscriptionTimes": "-"
-    },
     {
       "companyName": "Atomberg Technologies Limited",
       "platform": null,
@@ -56,8 +16,8 @@
       "faceValue": null,
       "issueSize": "₹1329.57 Cr",
       "gmp": {
-        "value": 27.0,
-        "percent": 21.26
+        "value": 29.0,
+        "percent": 22.83
       },
       "subscriptionTimes": "-"
     },
@@ -110,38 +70,38 @@
       "subscriptionTimes": "0.36x"
     },
     {
-      "companyName": "Mehta Hitech Industries Limited",
+      "companyName": "Lalbaba Engineering Limited",
       "platform": null,
       "status": "open",
       "openDate": null,
       "closeDate": null,
-      "listingDate": "2026-12-15",
+      "listingDate": "2026-12-17",
       "priceBand": null,
-      "lotSize": "60",
+      "lotSize": "35",
       "faceValue": null,
-      "issueSize": "₹153.24 Cr",
+      "issueSize": "₹967.00 Cr",
       "gmp": {
-        "value": 24.0,
-        "percent": 10.0
+        "value": 67.0,
+        "percent": 15.88
       },
-      "subscriptionTimes": "5.81x"
+      "subscriptionTimes": "-"
     },
     {
-      "companyName": "Milestone Gears Limited",
+      "companyName": "Social Worth Technologies Limited",
       "platform": null,
       "status": "open",
       "openDate": null,
       "closeDate": null,
-      "listingDate": "2026-12-15",
+      "listingDate": "2026-12-17",
       "priceBand": null,
-      "lotSize": "67",
+      "lotSize": "83",
       "faceValue": null,
-      "issueSize": "₹975.00 Cr",
+      "issueSize": "₹1418.81 Cr",
       "gmp": {
-        "value": 5.0,
-        "percent": 2.25
+        "value": 7.0,
+        "percent": 3.91
       },
-      "subscriptionTimes": "0.21x"
+      "subscriptionTimes": "-"
     },
     {
       "companyName": "Veritas Finance Limited",
