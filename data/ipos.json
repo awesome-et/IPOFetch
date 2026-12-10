@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-10T04:45:06Z",
+  "generatedAt": "2026-12-10T21:29:52Z",
   "ipos": [
     {
-      "companyName": "Atomberg Technologies Limited",
-      "platform": null,
+      "companyName": "Dasra Healthcare Limited",
+      "platform": "SME",
       "status": "upcoming",
-      "openDate": "2026-12-11",
-      "closeDate": "2026-12-15",
-      "listingDate": "2026-12-18",
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "listingDate": "2026-12-22",
       "priceBand": {
-        "min": 120.0,
-        "max": 127.0
+        "min": 184.0,
+        "max": 194.0
       },
-      "lotSize": "118",
+      "lotSize": "600",
       "faceValue": null,
-      "issueSize": "₹1329.57 Cr",
+      "issueSize": "₹72.75 Cr",
       "gmp": {
-        "value": 29.0,
-        "percent": 22.83
+        "value": null,
+        "percent": 0.0
       },
       "subscriptionTimes": "-"
     },
@@ -50,7 +50,24 @@
         "value": 2.0,
         "percent": 1.89
       },
-      "subscriptionTimes": "0.49x"
+      "subscriptionTimes": "0.7x"
+    },
+    {
+      "companyName": "Atomberg Technologies Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-18",
+      "priceBand": null,
+      "lotSize": "118",
+      "faceValue": null,
+      "issueSize": "₹1329.57 Cr",
+      "gmp": {
+        "value": 40.0,
+        "percent": 31.5
+      },
+      "subscriptionTimes": "-"
     },
     {
       "companyName": "InCred Holdings Limited",
@@ -64,10 +81,10 @@
       "faceValue": null,
       "issueSize": "₹1494.05 Cr",
       "gmp": {
-        "value": 2.0,
-        "percent": 1.54
+        "value": 1.25,
+        "percent": 0.96
       },
-      "subscriptionTimes": "0.36x"
+      "subscriptionTimes": "0.71x"
     },
     {
       "companyName": "Lalbaba Engineering Limited",
@@ -81,10 +98,24 @@
       "faceValue": null,
       "issueSize": "₹967.00 Cr",
       "gmp": {
-        "value": 67.0,
-        "percent": 15.88
+        "value": 83.0,
+        "percent": 19.67
       },
-      "subscriptionTimes": "-"
+      "subscriptionTimes": "0.41x"
+    },
+    {
+      "companyName": "Oravel Stays Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": null,
+      "priceBand": null,
+      "lotSize": null,
+      "faceValue": null,
+      "issueSize": null,
+      "gmp": null,
+      "subscriptionTimes": null
     },
     {
       "companyName": "Social Worth Technologies Limited",
@@ -96,12 +127,12 @@
       "priceBand": null,
       "lotSize": "83",
       "faceValue": null,
-      "issueSize": "₹1418.81 Cr",
+      "issueSize": "₹1418.39 Cr",
       "gmp": {
-        "value": 7.0,
-        "percent": 3.91
+        "value": 2.0,
+        "percent": 1.12
       },
-      "subscriptionTimes": "-"
+      "subscriptionTimes": "0.32x"
     },
     {
       "companyName": "Veritas Finance Limited",
@@ -118,7 +149,7 @@
         "value": 3.0,
         "percent": 0.85
       },
-      "subscriptionTimes": "0.05x"
+      "subscriptionTimes": "0.32x"
     }
   ]
 }
