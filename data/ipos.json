@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-10T21:29:52Z",
+  "generatedAt": "2026-12-11T11:13:05Z",
   "ipos": [
+    {
+      "companyName": "Alps Digital Devices Limited",
+      "platform": "SME",
+      "status": "upcoming",
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "listingDate": "2026-12-22",
+      "priceBand": {
+        "min": 112.0,
+        "max": 118.0
+      },
+      "lotSize": "1200",
+      "faceValue": null,
+      "issueSize": "₹56.75 Cr",
+      "gmp": {
+        "value": null,
+        "percent": 0.0
+      },
+      "subscriptionTimes": "-"
+    },
     {
       "companyName": "Dasra Healthcare Limited",
       "platform": "SME",
@@ -36,26 +56,9 @@
       "subscriptionTimes": null
     },
     {
-      "companyName": "Aditya Creative Ornaments Limited",
-      "platform": "SME",
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-16",
-      "priceBand": null,
-      "lotSize": "1200",
-      "faceValue": null,
-      "issueSize": "₹55.08 Cr",
-      "gmp": {
-        "value": 2.0,
-        "percent": 1.89
-      },
-      "subscriptionTimes": "0.7x"
-    },
-    {
       "companyName": "Atomberg Technologies Limited",
       "platform": null,
-      "status": "upcoming",
+      "status": "open",
       "openDate": null,
       "closeDate": null,
       "listingDate": "2026-12-18",
@@ -64,27 +67,10 @@
       "faceValue": null,
       "issueSize": "₹1329.57 Cr",
       "gmp": {
-        "value": 40.0,
-        "percent": 31.5
+        "value": 49.0,
+        "percent": 38.58
       },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "InCred Holdings Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-16",
-      "priceBand": null,
-      "lotSize": "115",
-      "faceValue": null,
-      "issueSize": "₹1494.05 Cr",
-      "gmp": {
-        "value": 1.25,
-        "percent": 0.96
-      },
-      "subscriptionTimes": "0.71x"
+      "subscriptionTimes": "2.33x"
     },
     {
       "companyName": "Lalbaba Engineering Limited",
@@ -98,10 +84,10 @@
       "faceValue": null,
       "issueSize": "₹967.00 Cr",
       "gmp": {
-        "value": 83.0,
-        "percent": 19.67
+        "value": 85.0,
+        "percent": 20.14
       },
-      "subscriptionTimes": "0.41x"
+      "subscriptionTimes": "1.51x"
     },
     {
       "companyName": "Oravel Stays Limited",
@@ -132,24 +118,7 @@
         "value": 2.0,
         "percent": 1.12
       },
-      "subscriptionTimes": "0.32x"
-    },
-    {
-      "companyName": "Veritas Finance Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-16",
-      "priceBand": null,
-      "lotSize": "42",
-      "faceValue": null,
-      "issueSize": "₹1183.57 Cr",
-      "gmp": {
-        "value": 3.0,
-        "percent": 0.85
-      },
-      "subscriptionTimes": "0.32x"
+      "subscriptionTimes": "0.39x"
     }
   ]
 }
