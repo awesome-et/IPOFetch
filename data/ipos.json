@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:13:05Z",
+  "generatedAt": "2026-12-12T04:39:04Z",
   "ipos": [
     {
       "companyName": "Alps Digital Devices Limited",
@@ -42,20 +42,6 @@
       "subscriptionTimes": "-"
     },
     {
-      "companyName": "Adani Enterprises Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": null,
-      "priceBand": null,
-      "lotSize": null,
-      "faceValue": null,
-      "issueSize": null,
-      "gmp": null,
-      "subscriptionTimes": null
-    },
-    {
       "companyName": "Atomberg Technologies Limited",
       "platform": null,
       "status": "open",
@@ -67,10 +53,10 @@
       "faceValue": null,
       "issueSize": "₹1329.57 Cr",
       "gmp": {
-        "value": 49.0,
-        "percent": 38.58
+        "value": 50.0,
+        "percent": 39.37
       },
-      "subscriptionTimes": "2.33x"
+      "subscriptionTimes": "2.42x"
     },
     {
       "companyName": "Lalbaba Engineering Limited",
@@ -84,10 +70,10 @@
       "faceValue": null,
       "issueSize": "₹967.00 Cr",
       "gmp": {
-        "value": 85.0,
-        "percent": 20.14
+        "value": 81.0,
+        "percent": 19.19
       },
-      "subscriptionTimes": "1.51x"
+      "subscriptionTimes": "1.59x"
     },
     {
       "companyName": "Oravel Stays Limited",
@@ -115,8 +101,8 @@
       "faceValue": null,
       "issueSize": "₹1418.39 Cr",
       "gmp": {
-        "value": 2.0,
-        "percent": 1.12
+        "value": 4.5,
+        "percent": 2.51
       },
       "subscriptionTimes": "0.39x"
     }
