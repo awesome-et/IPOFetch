@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:08:51Z",
+  "generatedAt": "2026-12-13T09:19:45Z",
   "ipos": [
     {
       "companyName": "Alps Digital Devices Limited",
@@ -53,8 +53,8 @@
       "faceValue": null,
       "issueSize": "₹1329.57 Cr",
       "gmp": {
-        "value": 60.0,
-        "percent": 47.24
+        "value": 63.0,
+        "percent": 49.61
       },
       "subscriptionTimes": "2.42x"
     },
@@ -70,8 +70,8 @@
       "faceValue": null,
       "issueSize": "₹967.00 Cr",
       "gmp": {
-        "value": 83.0,
-        "percent": 19.67
+        "value": 82.0,
+        "percent": 19.43
       },
       "subscriptionTimes": "1.59x"
     },
@@ -101,8 +101,8 @@
       "faceValue": null,
       "issueSize": "₹1418.39 Cr",
       "gmp": {
-        "value": 4.5,
-        "percent": 2.51
+        "value": 5.0,
+        "percent": 2.79
       },
       "subscriptionTimes": "0.39x"
     }
