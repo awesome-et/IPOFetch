@@ -1,46 +1,6 @@
 {
-  "generatedAt": "2026-12-14T16:28:19Z",
+  "generatedAt": "2026-12-15T13:31:09Z",
   "ipos": [
-    {
-      "companyName": "Alps Digital Devices Limited",
-      "platform": "SME",
-      "status": "upcoming",
-      "openDate": "2026-12-15",
-      "closeDate": "2026-12-17",
-      "listingDate": "2026-12-22",
-      "priceBand": {
-        "min": 112.0,
-        "max": 118.0
-      },
-      "lotSize": "1200",
-      "faceValue": null,
-      "issueSize": "₹56.75 Cr",
-      "gmp": {
-        "value": null,
-        "percent": 0.0
-      },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Dasra Healthcare Limited",
-      "platform": "SME",
-      "status": "upcoming",
-      "openDate": "2026-12-15",
-      "closeDate": "2026-12-17",
-      "listingDate": "2026-12-22",
-      "priceBand": {
-        "min": 184.0,
-        "max": 194.0
-      },
-      "lotSize": "600",
-      "faceValue": null,
-      "issueSize": "₹72.75 Cr",
-      "gmp": {
-        "value": 20.0,
-        "percent": 10.31
-      },
-      "subscriptionTimes": "-"
-    },
     {
       "companyName": "Sillverton Industries Limited",
       "platform": null,
@@ -56,8 +16,8 @@
       "faceValue": null,
       "issueSize": "₹425.00 Cr",
       "gmp": {
-        "value": 9.0,
-        "percent": 12.5
+        "value": 8.0,
+        "percent": 11.11
       },
       "subscriptionTimes": "-"
     },
@@ -76,27 +36,124 @@
       "faceValue": null,
       "issueSize": "₹2116.21 Cr",
       "gmp": {
-        "value": 9.0,
-        "percent": 8.18
+        "value": 3.0,
+        "percent": 2.73
       },
       "subscriptionTimes": "-"
     },
     {
-      "companyName": "Atomberg Technologies Limited",
+      "companyName": "APPL Containers Limited",
       "platform": null,
+      "status": "upcoming",
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "listingDate": "2026-12-24",
+      "priceBand": {
+        "min": 774.0,
+        "max": 819.0
+      },
+      "lotSize": "18",
+      "faceValue": null,
+      "issueSize": "₹306.72 Cr",
+      "gmp": {
+        "value": 24.0,
+        "percent": 2.93
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Carlsberg India Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "listingDate": "2026-12-24",
+      "priceBand": {
+        "min": 404.0,
+        "max": 425.0
+      },
+      "lotSize": "35",
+      "faceValue": null,
+      "issueSize": "₹3672.80 Cr",
+      "gmp": {
+        "value": 100.0,
+        "percent": 23.53
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Hotel Polo Towers Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "listingDate": "2026-12-24",
+      "priceBand": {
+        "min": 255.0,
+        "max": 268.0
+      },
+      "lotSize": "55",
+      "faceValue": null,
+      "issueSize": "₹418.00 Cr",
+      "gmp": {
+        "value": null,
+        "percent": 0.0
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Ujin Pharma Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "listingDate": "2026-12-24",
+      "priceBand": {
+        "min": 145.0,
+        "max": 153.0
+      },
+      "lotSize": "90",
+      "faceValue": null,
+      "issueSize": "₹293.02 Cr",
+      "gmp": {
+        "value": 5.0,
+        "percent": 3.27
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Alps Digital Devices Limited",
+      "platform": "SME",
       "status": "open",
       "openDate": null,
       "closeDate": null,
-      "listingDate": "2026-12-18",
+      "listingDate": "2026-12-22",
       "priceBand": null,
-      "lotSize": "118",
+      "lotSize": "1200",
       "faceValue": null,
-      "issueSize": "₹1329.26 Cr",
+      "issueSize": "₹56.75 Cr",
       "gmp": {
-        "value": 52.0,
-        "percent": 40.94
+        "value": null,
+        "percent": 0.0
       },
-      "subscriptionTimes": "15.74x"
+      "subscriptionTimes": "1.43x"
+    },
+    {
+      "companyName": "Dasra Healthcare Limited",
+      "platform": "SME",
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-22",
+      "priceBand": null,
+      "lotSize": "600",
+      "faceValue": null,
+      "issueSize": "₹72.75 Cr",
+      "gmp": {
+        "value": 25.0,
+        "percent": 12.89
+      },
+      "subscriptionTimes": "0.35x"
     },
     {
       "companyName": "Oravel Stays Limited",
