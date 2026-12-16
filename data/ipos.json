@@ -1,46 +1,6 @@
 {
-  "generatedAt": "2026-12-15T13:31:09Z",
+  "generatedAt": "2026-12-16T06:49:49Z",
   "ipos": [
-    {
-      "companyName": "Sillverton Industries Limited",
-      "platform": null,
-      "status": "upcoming",
-      "openDate": "2026-12-16",
-      "closeDate": "2026-12-18",
-      "listingDate": "2026-12-23",
-      "priceBand": {
-        "min": 68.0,
-        "max": 72.0
-      },
-      "lotSize": "208",
-      "faceValue": null,
-      "issueSize": "₹425.00 Cr",
-      "gmp": {
-        "value": 8.0,
-        "percent": 11.11
-      },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Svatantra Microfin Limited",
-      "platform": null,
-      "status": "upcoming",
-      "openDate": "2026-12-16",
-      "closeDate": "2026-12-18",
-      "listingDate": "2026-12-23",
-      "priceBand": {
-        "min": 104.0,
-        "max": 110.0
-      },
-      "lotSize": "136",
-      "faceValue": null,
-      "issueSize": "₹2116.21 Cr",
-      "gmp": {
-        "value": 3.0,
-        "percent": 2.73
-      },
-      "subscriptionTimes": "-"
-    },
     {
       "companyName": "APPL Containers Limited",
       "platform": null,
@@ -76,8 +36,8 @@
       "faceValue": null,
       "issueSize": "₹3672.80 Cr",
       "gmp": {
-        "value": 100.0,
-        "percent": 23.53
+        "value": 101.0,
+        "percent": 23.76
       },
       "subscriptionTimes": "-"
     },
@@ -153,21 +113,41 @@
         "value": 25.0,
         "percent": 12.89
       },
-      "subscriptionTimes": "0.35x"
+      "subscriptionTimes": "0.36x"
     },
     {
-      "companyName": "Oravel Stays Limited",
+      "companyName": "Sillverton Industries Limited",
       "platform": null,
       "status": "open",
       "openDate": null,
       "closeDate": null,
-      "listingDate": null,
+      "listingDate": "2026-12-23",
       "priceBand": null,
-      "lotSize": null,
+      "lotSize": "208",
       "faceValue": null,
-      "issueSize": null,
-      "gmp": null,
-      "subscriptionTimes": null
+      "issueSize": "₹425.00 Cr",
+      "gmp": {
+        "value": 9.0,
+        "percent": 12.5
+      },
+      "subscriptionTimes": "0.33x"
+    },
+    {
+      "companyName": "Svatantra Microfin Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-23",
+      "priceBand": null,
+      "lotSize": "136",
+      "faceValue": null,
+      "issueSize": "₹2116.21 Cr",
+      "gmp": {
+        "value": 1.0,
+        "percent": 0.91
+      },
+      "subscriptionTimes": "0.04x"
     }
   ]
 }
