@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:49:49Z",
+  "generatedAt": "2026-12-16T18:28:52Z",
   "ipos": [
     {
       "companyName": "APPL Containers Limited",
@@ -16,8 +16,8 @@
       "faceValue": null,
       "issueSize": "₹306.72 Cr",
       "gmp": {
-        "value": 24.0,
-        "percent": 2.93
+        "value": 26.0,
+        "percent": 3.17
       },
       "subscriptionTimes": "-"
     },
@@ -36,8 +36,28 @@
       "faceValue": null,
       "issueSize": "₹3672.80 Cr",
       "gmp": {
-        "value": 101.0,
-        "percent": 23.76
+        "value": 90.0,
+        "percent": 21.18
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Harit Industries Limited",
+      "platform": "SME",
+      "status": "upcoming",
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "listingDate": "2026-12-24",
+      "priceBand": {
+        "min": 114.0,
+        "max": 120.0
+      },
+      "lotSize": "1200",
+      "faceValue": null,
+      "issueSize": "₹70.00 Cr",
+      "gmp": {
+        "value": null,
+        "percent": 0.0
       },
       "subscriptionTimes": "-"
     },
@@ -82,6 +102,46 @@
       "subscriptionTimes": "-"
     },
     {
+      "companyName": "Anjali Labtech Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": "2026-12-18",
+      "closeDate": "2026-12-22",
+      "listingDate": "2026-12-28",
+      "priceBand": {
+        "min": 512.0,
+        "max": 539.0
+      },
+      "lotSize": "27",
+      "faceValue": null,
+      "issueSize": "₹1100.00 Cr",
+      "gmp": {
+        "value": 303.0,
+        "percent": 56.22
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "NDR InvIT Trust",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": "2026-12-18",
+      "closeDate": "2026-12-22",
+      "listingDate": "2026-12-31",
+      "priceBand": {
+        "min": 144.0,
+        "max": 145.0
+      },
+      "lotSize": "103",
+      "faceValue": null,
+      "issueSize": "₹750.00 Cr",
+      "gmp": {
+        "value": null,
+        "percent": 0.0
+      },
+      "subscriptionTimes": "-"
+    },
+    {
       "companyName": "Alps Digital Devices Limited",
       "platform": "SME",
       "status": "open",
@@ -96,7 +156,7 @@
         "value": null,
         "percent": 0.0
       },
-      "subscriptionTimes": "1.43x"
+      "subscriptionTimes": "1.5x"
     },
     {
       "companyName": "Dasra Healthcare Limited",
@@ -113,7 +173,7 @@
         "value": 25.0,
         "percent": 12.89
       },
-      "subscriptionTimes": "0.36x"
+      "subscriptionTimes": "0.43x"
     },
     {
       "companyName": "Sillverton Industries Limited",
@@ -127,10 +187,10 @@
       "faceValue": null,
       "issueSize": "₹425.00 Cr",
       "gmp": {
-        "value": 9.0,
-        "percent": 12.5
+        "value": 6.0,
+        "percent": 8.33
       },
-      "subscriptionTimes": "0.33x"
+      "subscriptionTimes": "1.09x"
     },
     {
       "companyName": "Svatantra Microfin Limited",
@@ -142,12 +202,12 @@
       "priceBand": null,
       "lotSize": "136",
       "faceValue": null,
-      "issueSize": "₹2116.21 Cr",
+      "issueSize": "₹2115.00 Cr",
       "gmp": {
         "value": 1.0,
         "percent": 0.91
       },
-      "subscriptionTimes": "0.04x"
+      "subscriptionTimes": "0.4x"
     }
   ]
 }
