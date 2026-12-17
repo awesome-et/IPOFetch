@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:51:21Z",
+  "generatedAt": "2026-12-17T14:42:16Z",
   "ipos": [
     {
       "companyName": "Anjali Labtech Limited",
@@ -56,7 +56,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "1.15x"
+      "subscriptionTimes": "3.26x"
     },
     {
       "companyName": "Carlsberg India Limited",
@@ -73,7 +73,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "0.39x"
+      "subscriptionTimes": "0.8x"
     },
     {
       "companyName": "Harit Industries Limited",
@@ -90,7 +90,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "0.54x"
+      "subscriptionTimes": "1.32x"
     },
     {
       "companyName": "Hotel Polo Towers Limited",
@@ -124,7 +124,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "1.63x"
+      "subscriptionTimes": "2.27x"
     },
     {
       "companyName": "Svatantra Microfin Limited",
@@ -141,7 +141,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "0.45x"
+      "subscriptionTimes": "0.5x"
     },
     {
       "companyName": "Ujin Pharma Limited",
@@ -158,7 +158,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "0.24x"
+      "subscriptionTimes": "0.43x"
     }
   ]
 }
