@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:10:19Z",
+  "generatedAt": "2026-12-17T07:51:21Z",
   "ipos": [
     {
       "companyName": "Anjali Labtech Limited",
@@ -16,8 +16,8 @@
       "faceValue": null,
       "issueSize": "₹1100.00 Cr",
       "gmp": {
-        "value": 303.0,
-        "percent": 56.22
+        "value": null,
+        "percent": null
       },
       "subscriptionTimes": "-"
     },
@@ -37,7 +37,7 @@
       "issueSize": "₹750.00 Cr",
       "gmp": {
         "value": null,
-        "percent": 0.0
+        "percent": null
       },
       "subscriptionTimes": "-"
     },
@@ -53,10 +53,10 @@
       "faceValue": null,
       "issueSize": "₹306.72 Cr",
       "gmp": {
-        "value": 26.0,
-        "percent": 3.17
+        "value": null,
+        "percent": null
       },
-      "subscriptionTimes": "-"
+      "subscriptionTimes": "1.15x"
     },
     {
       "companyName": "Carlsberg India Limited",
@@ -70,10 +70,10 @@
       "faceValue": null,
       "issueSize": "₹3672.80 Cr",
       "gmp": {
-        "value": 90.0,
-        "percent": 21.18
+        "value": null,
+        "percent": null
       },
-      "subscriptionTimes": "-"
+      "subscriptionTimes": "0.39x"
     },
     {
       "companyName": "Harit Industries Limited",
@@ -88,9 +88,9 @@
       "issueSize": "₹70.00 Cr",
       "gmp": {
         "value": null,
-        "percent": 0.0
+        "percent": null
       },
-      "subscriptionTimes": "-"
+      "subscriptionTimes": "0.54x"
     },
     {
       "companyName": "Hotel Polo Towers Limited",
@@ -105,9 +105,9 @@
       "issueSize": "₹418.00 Cr",
       "gmp": {
         "value": null,
-        "percent": 0.0
+        "percent": null
       },
-      "subscriptionTimes": "-"
+      "subscriptionTimes": "0.05x"
     },
     {
       "companyName": "Sillverton Industries Limited",
@@ -121,10 +121,10 @@
       "faceValue": null,
       "issueSize": "₹425.00 Cr",
       "gmp": {
-        "value": 6.0,
-        "percent": 8.33
+        "value": null,
+        "percent": null
       },
-      "subscriptionTimes": "1.09x"
+      "subscriptionTimes": "1.63x"
     },
     {
       "companyName": "Svatantra Microfin Limited",
@@ -138,10 +138,10 @@
       "faceValue": null,
       "issueSize": "₹2115.00 Cr",
       "gmp": {
-        "value": 1.0,
-        "percent": 0.91
+        "value": null,
+        "percent": null
       },
-      "subscriptionTimes": "0.4x"
+      "subscriptionTimes": "0.45x"
     },
     {
       "companyName": "Ujin Pharma Limited",
@@ -155,10 +155,10 @@
       "faceValue": null,
       "issueSize": "₹293.02 Cr",
       "gmp": {
-        "value": 5.0,
-        "percent": 3.27
+        "value": null,
+        "percent": null
       },
-      "subscriptionTimes": "-"
+      "subscriptionTimes": "0.24x"
     }
   ]
 }
