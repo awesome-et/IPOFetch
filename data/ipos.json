@@ -1,106 +1,6 @@
 {
-  "generatedAt": "2026-12-16T18:28:52Z",
+  "generatedAt": "2026-12-17T01:10:19Z",
   "ipos": [
-    {
-      "companyName": "APPL Containers Limited",
-      "platform": null,
-      "status": "upcoming",
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "listingDate": "2026-12-24",
-      "priceBand": {
-        "min": 774.0,
-        "max": 819.0
-      },
-      "lotSize": "18",
-      "faceValue": null,
-      "issueSize": "₹306.72 Cr",
-      "gmp": {
-        "value": 26.0,
-        "percent": 3.17
-      },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Carlsberg India Limited",
-      "platform": null,
-      "status": "upcoming",
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "listingDate": "2026-12-24",
-      "priceBand": {
-        "min": 404.0,
-        "max": 425.0
-      },
-      "lotSize": "35",
-      "faceValue": null,
-      "issueSize": "₹3672.80 Cr",
-      "gmp": {
-        "value": 90.0,
-        "percent": 21.18
-      },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Harit Industries Limited",
-      "platform": "SME",
-      "status": "upcoming",
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "listingDate": "2026-12-24",
-      "priceBand": {
-        "min": 114.0,
-        "max": 120.0
-      },
-      "lotSize": "1200",
-      "faceValue": null,
-      "issueSize": "₹70.00 Cr",
-      "gmp": {
-        "value": null,
-        "percent": 0.0
-      },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Hotel Polo Towers Limited",
-      "platform": null,
-      "status": "upcoming",
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "listingDate": "2026-12-24",
-      "priceBand": {
-        "min": 255.0,
-        "max": 268.0
-      },
-      "lotSize": "55",
-      "faceValue": null,
-      "issueSize": "₹418.00 Cr",
-      "gmp": {
-        "value": null,
-        "percent": 0.0
-      },
-      "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Ujin Pharma Limited",
-      "platform": null,
-      "status": "upcoming",
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "listingDate": "2026-12-24",
-      "priceBand": {
-        "min": 145.0,
-        "max": 153.0
-      },
-      "lotSize": "90",
-      "faceValue": null,
-      "issueSize": "₹293.02 Cr",
-      "gmp": {
-        "value": 5.0,
-        "percent": 3.27
-      },
-      "subscriptionTimes": "-"
-    },
     {
       "companyName": "Anjali Labtech Limited",
       "platform": null,
@@ -142,38 +42,72 @@
       "subscriptionTimes": "-"
     },
     {
-      "companyName": "Alps Digital Devices Limited",
+      "companyName": "APPL Containers Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-24",
+      "priceBand": null,
+      "lotSize": "18",
+      "faceValue": null,
+      "issueSize": "₹306.72 Cr",
+      "gmp": {
+        "value": 26.0,
+        "percent": 3.17
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Carlsberg India Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-24",
+      "priceBand": null,
+      "lotSize": "35",
+      "faceValue": null,
+      "issueSize": "₹3672.80 Cr",
+      "gmp": {
+        "value": 90.0,
+        "percent": 21.18
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Harit Industries Limited",
       "platform": "SME",
       "status": "open",
       "openDate": null,
       "closeDate": null,
-      "listingDate": "2026-12-22",
+      "listingDate": "2026-12-24",
       "priceBand": null,
       "lotSize": "1200",
       "faceValue": null,
-      "issueSize": "₹56.75 Cr",
+      "issueSize": "₹70.00 Cr",
       "gmp": {
         "value": null,
         "percent": 0.0
       },
-      "subscriptionTimes": "1.5x"
+      "subscriptionTimes": "-"
     },
     {
-      "companyName": "Dasra Healthcare Limited",
-      "platform": "SME",
+      "companyName": "Hotel Polo Towers Limited",
+      "platform": null,
       "status": "open",
       "openDate": null,
       "closeDate": null,
-      "listingDate": "2026-12-22",
+      "listingDate": "2026-12-24",
       "priceBand": null,
-      "lotSize": "600",
+      "lotSize": "55",
       "faceValue": null,
-      "issueSize": "₹72.75 Cr",
+      "issueSize": "₹418.00 Cr",
       "gmp": {
-        "value": 25.0,
-        "percent": 12.89
+        "value": null,
+        "percent": 0.0
       },
-      "subscriptionTimes": "0.43x"
+      "subscriptionTimes": "-"
     },
     {
       "companyName": "Sillverton Industries Limited",
@@ -208,6 +142,23 @@
         "percent": 0.91
       },
       "subscriptionTimes": "0.4x"
+    },
+    {
+      "companyName": "Ujin Pharma Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": "2026-12-24",
+      "priceBand": null,
+      "lotSize": "90",
+      "faceValue": null,
+      "issueSize": "₹293.02 Cr",
+      "gmp": {
+        "value": 5.0,
+        "percent": 3.27
+      },
+      "subscriptionTimes": "-"
     }
   ]
 }
