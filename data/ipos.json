@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:03:08Z",
+  "generatedAt": "2026-12-18T07:25:41Z",
   "ipos": [
     {
       "companyName": "APPL Containers Limited",
@@ -16,12 +16,12 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "3.26x"
+      "subscriptionTimes": "3.47x"
     },
     {
       "companyName": "Anjali Labtech Limited",
       "platform": null,
-      "status": "upcoming",
+      "status": "open",
       "openDate": null,
       "closeDate": null,
       "listingDate": "2026-12-28",
@@ -33,7 +33,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "-"
+      "subscriptionTimes": "1.02x"
     },
     {
       "companyName": "Carlsberg India Limited",
@@ -50,7 +50,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "0.8x"
+      "subscriptionTimes": "1.31x"
     },
     {
       "companyName": "Harit Industries Limited",
@@ -67,7 +67,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "1.32x"
+      "subscriptionTimes": "1.33x"
     },
     {
       "companyName": "Hotel Polo Towers Limited",
@@ -84,12 +84,12 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "0.05x"
+      "subscriptionTimes": "0.08x"
     },
     {
       "companyName": "NDR InvIT Trust",
       "platform": null,
-      "status": "upcoming",
+      "status": "open",
       "openDate": null,
       "closeDate": null,
       "listingDate": "2026-12-31",
@@ -102,40 +102,6 @@
         "percent": null
       },
       "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Sillverton Industries Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-23",
-      "priceBand": null,
-      "lotSize": "208",
-      "faceValue": null,
-      "issueSize": "₹425.00 Cr",
-      "gmp": {
-        "value": null,
-        "percent": null
-      },
-      "subscriptionTimes": "2.27x"
-    },
-    {
-      "companyName": "Svatantra Microfin Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-23",
-      "priceBand": null,
-      "lotSize": "136",
-      "faceValue": null,
-      "issueSize": "₹2115.00 Cr",
-      "gmp": {
-        "value": null,
-        "percent": null
-      },
-      "subscriptionTimes": "0.5x"
     },
     {
       "companyName": "Ujin Pharma Limited",
@@ -152,7 +118,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "0.43x"
+      "subscriptionTimes": "0.52x"
     }
   ]
 }
