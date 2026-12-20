@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:00:16Z",
+  "generatedAt": "2026-12-20T21:11:01Z",
   "ipos": [
     {
       "companyName": "Krishna Buildspace Limited",
@@ -111,6 +111,20 @@
         "percent": null
       },
       "subscriptionTimes": "2.32x"
+    },
+    {
+      "companyName": "Eco Fuel Systems (India) Limited",
+      "platform": null,
+      "status": "open",
+      "openDate": null,
+      "closeDate": null,
+      "listingDate": null,
+      "priceBand": null,
+      "lotSize": null,
+      "faceValue": null,
+      "issueSize": null,
+      "gmp": null,
+      "subscriptionTimes": null
     },
     {
       "companyName": "Harit Industries Limited",
