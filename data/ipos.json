@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:48:37Z",
+  "generatedAt": "2026-12-21T07:59:34Z",
   "ipos": [
     {
       "companyName": "Krishna Buildspace Limited",
@@ -62,23 +62,6 @@
       "subscriptionTimes": "-"
     },
     {
-      "companyName": "APPL Containers Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-24",
-      "priceBand": null,
-      "lotSize": "18",
-      "faceValue": null,
-      "issueSize": "₹306.72 Cr",
-      "gmp": {
-        "value": null,
-        "percent": null
-      },
-      "subscriptionTimes": "3.73x"
-    },
-    {
       "companyName": "Anjali Labtech Limited",
       "platform": null,
       "status": "open",
@@ -93,24 +76,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "3.09x"
-    },
-    {
-      "companyName": "Carlsberg India Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-24",
-      "priceBand": null,
-      "lotSize": "35",
-      "faceValue": null,
-      "issueSize": "₹3672.80 Cr",
-      "gmp": {
-        "value": null,
-        "percent": null
-      },
-      "subscriptionTimes": "2.32x"
+      "subscriptionTimes": "10.7x"
     },
     {
       "companyName": "Eco Fuel Systems (India) Limited",
@@ -125,40 +91,6 @@
       "issueSize": null,
       "gmp": null,
       "subscriptionTimes": null
-    },
-    {
-      "companyName": "Harit Industries Limited",
-      "platform": "SME",
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-24",
-      "priceBand": null,
-      "lotSize": "1200",
-      "faceValue": null,
-      "issueSize": "₹70.00 Cr",
-      "gmp": {
-        "value": null,
-        "percent": null
-      },
-      "subscriptionTimes": "1.63x"
-    },
-    {
-      "companyName": "Hotel Polo Towers Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-24",
-      "priceBand": null,
-      "lotSize": "55",
-      "faceValue": null,
-      "issueSize": "₹418.00 Cr",
-      "gmp": {
-        "value": null,
-        "percent": null
-      },
-      "subscriptionTimes": "0.09x"
     },
     {
       "companyName": "NDR InvIT Trust",
@@ -176,23 +108,6 @@
         "percent": null
       },
       "subscriptionTimes": "0.01x"
-    },
-    {
-      "companyName": "Ujin Pharma Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": "2026-12-24",
-      "priceBand": null,
-      "lotSize": "90",
-      "faceValue": null,
-      "issueSize": "₹293.02 Cr",
-      "gmp": {
-        "value": null,
-        "percent": null
-      },
-      "subscriptionTimes": "1.42x"
     }
   ]
 }
