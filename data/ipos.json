@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:26:16Z",
+  "generatedAt": "2026-12-23T20:57:37Z",
   "ipos": [
     {
       "companyName": "Conceptia Technologies Limited",
@@ -80,20 +80,6 @@
         "percent": null
       },
       "subscriptionTimes": "-"
-    },
-    {
-      "companyName": "Eco Fuel Systems (India) Limited",
-      "platform": null,
-      "status": "open",
-      "openDate": null,
-      "closeDate": null,
-      "listingDate": null,
-      "priceBand": null,
-      "lotSize": null,
-      "faceValue": null,
-      "issueSize": null,
-      "gmp": null,
-      "subscriptionTimes": null
     },
     {
       "companyName": "Krishna Buildspace Limited",
