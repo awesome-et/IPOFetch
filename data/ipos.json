@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:57:58Z",
+  "generatedAt": "2026-12-23T15:26:16Z",
   "ipos": [
     {
       "companyName": "Conceptia Technologies Limited",
@@ -15,6 +15,46 @@
       "lotSize": "1600",
       "faceValue": null,
       "issueSize": "₹21.07 Cr",
+      "gmp": {
+        "value": null,
+        "percent": null
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Oswal Cables Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "listingDate": "2027-01-04",
+      "priceBand": {
+        "min": 100.0,
+        "max": 106.0
+      },
+      "lotSize": "141",
+      "faceValue": null,
+      "issueSize": "₹435.00 Cr",
+      "gmp": {
+        "value": null,
+        "percent": null
+      },
+      "subscriptionTimes": "-"
+    },
+    {
+      "companyName": "Shriram Food Industry Limited",
+      "platform": null,
+      "status": "upcoming",
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "listingDate": "2027-01-04",
+      "priceBand": {
+        "min": 52.0,
+        "max": 57.0
+      },
+      "lotSize": "260",
+      "faceValue": null,
+      "issueSize": "₹150.43 Cr",
       "gmp": {
         "value": null,
         "percent": null
@@ -70,7 +110,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "0.73x"
+      "subscriptionTimes": "1.01x"
     },
     {
       "companyName": "Sagar Defence Engineering Limited",
@@ -87,7 +127,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "0.19x"
+      "subscriptionTimes": "0.27x"
     },
     {
       "companyName": "Supreet Chemicals Limited",
@@ -104,7 +144,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "1.47x"
+      "subscriptionTimes": "2.59x"
     }
   ]
 }
