@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:02:57Z",
+  "generatedAt": "2026-12-29T14:05:00Z",
   "ipos": [
     {
       "companyName": "Conceptia Technologies Limited",
@@ -16,7 +16,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "37.55x"
+      "subscriptionTimes": "195.63x"
     },
     {
       "companyName": "Oswal Cables Limited",
@@ -33,7 +33,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "0.33x"
+      "subscriptionTimes": "1.41x"
     },
     {
       "companyName": "Shriram Food Industry Limited",
@@ -50,7 +50,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "2.71x"
+      "subscriptionTimes": "5.74x"
     },
     {
       "companyName": "Transline Technologies Limited",
@@ -67,7 +67,7 @@
         "value": null,
         "percent": null
       },
-      "subscriptionTimes": "1.56x"
+      "subscriptionTimes": "3.31x"
     }
   ]
 }
